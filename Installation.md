@@ -13,4 +13,4 @@
 
 - git initialized (git init) 
 - repository connect (git remote add origin https://github.com/codestacx/test-react-app-demo.git)
-- push 
+- git push
